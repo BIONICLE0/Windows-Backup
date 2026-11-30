@@ -26,8 +26,8 @@
 
 ```bash
 # リポジトリのクローン
-git clone https://github.com/XXXX
-cd backup/01_file-backup
+git clone https://github.com/BIONICLE0/Windows-Backup.git
+cd Windows-Backup/01_file-backup
 ```
 
 ## 使い方

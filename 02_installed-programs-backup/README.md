@@ -35,8 +35,8 @@ PC の入れ替えや再セットアップの際に、何を入れていたか�
 
 ```bash
 # リポジトリのクローン
-git clone https://github.com/XXXX
-cd backup/02_installed-programs-backup
+git clone https://github.com/BIONICLE0/Windows-Backup.git
+cd Windows-Backup/02_installed-programs-backup
 ```
 
 ### 設定値の変更
